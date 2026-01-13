@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ademola | Frontend Developer</title>
+  <meta name="description" content="Frontend Developer building clean, fast and scalable web experiences." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark">
+
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">Gabrydev<span>.</span></div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn">☀️</button>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <div class="hero-left">
+          <h1>
+            <span id="type-title"></span><br />
+            <span class="accent" id="type-subtitle"></span>
+          </h1>
+
+          <p class="lead" id="type-text"></p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+          </div>
+
+          <div class="stats">
+            <div>
+              <strong>10+</strong>
+              <span>Projects</span>
+            </div>
+            <div>
+              <strong>1+</strong>
+              <span>Years Experience</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Commitment</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="profile-card">
+            <img src="./images/WhatsApp Image 2026-01-13 at 06.27.19.jpeg" alt="Ademola profile picture" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <p>About
+        I’m a developer passionate about crafting accessible, pixel-perfect user interfaces that blend thoughtful design
+        with robust engineering. My favorite work lies at the intersection of design and development, creating
+        experiences that not only look great but are meticulously built for performance and usability.
+        , ensuring our platform meets web accessibility standards and best practices to deliver an inclusive user
+        experience.
+
+        In the past, I've had the opportunity to develop software across a variety of settings — from advertising
+        agencies and large corporations to start-ups and small digital product studios. Additionally, I also released a
+        comprehensive video course a few years ago, guiding learners through building a web app with the Spotify API.
+
+
+
+        .
+      </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="./images/imgi_92_avdw7xsgz copy.png" alt="">
+          <div class="project-info">
+            <h3>Portfolio Website</h3>
+            <p>A responsive portfolio site built with HTML, CSS, and JS.</p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="#" class="btn overlay-btn">View</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="./images/landing.png" alt="Project Two" />
+          <div class="project-info">
+            <h3>Landing Page</h3>
+            <p>Modern landing page with smooth animations and interactivity.</p>
+            <div class="tech-tags">
+              <span>React</span>
+              <span>CSS</span>
+              <span>Animation</span>
+            </div>
+            <a href="#" class="btn overlay-btn">View</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="./images/imgi_95_original-23909ae05b7ad399e60a61467cca821f.png" alt="">
+          <div class="project-info">
+            <h3>Web App UI</h3>
+            <p>User-friendly UI with high-performance design and accessibility.</p>
+            <div class="tech-tags">
+              <span>JavaScript</span>
+              <span>CSS</span>
+              <span>Responsive</span>
+            </div>
+            <a href="#" class="btn overlay-btn">View</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+  <div class="container">
+
+    <h2 class="skills-title"><span>Skills</span></h2>
+
+    <div class="skills-grid">
+      <div class="skill-circle" data-value="90">HTML<br><strong>90%</strong></div>
+      <div class="skill-circle" data-value="85">CSS<br><strong>85%</strong></div>
+      <div class="skill-circle" data-value="80">JavaScript<br><strong>80%</strong></div>
+      <div class="skill-circle" data-value="75">React<br><strong>75%</strong></div>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <!-- CONTACT
+<section class="section" id="contact"><form class="contact-form" action="https://formspree.io/f/mwvvkrze" method="POST">
+  <input type="text" name="name" placeholder="Your Name" required />
+  <input type="email" name="email" placeholder="Your Email" required />
+  <textarea name="message" placeholder="Your Message" required></textarea>
+  <button type="submit" class="btn primary">Send Message</button>
+</form>
+
+</section>
+     -->
+    <section class="section" id="contact">
+      <h2>Contact Me</h2>
+      <p class="contact-intro">Have a project or idea? Send me a message and I’ll get back to you!</p>
+
+      <form class="contact-form" action="https://formspree.io/f/mwvvkrze" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="form-success" style="display:none; color:green; margin-top:10px;">Thank you! Your message has been sent.
+        </p>
+      </form>
+    </section>
+
+
+    <div>
+      <!-- Add this inside <main> just above </main> -->
+      <div class="social-icons">
+        <a href="https://wa.me/09167068286" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://x.com/gabryldev" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/Gabrydev2010" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/olamilekan-ademola-62987b3a5/" target="_blank"><i
+            class="fa-brands fa-linkedin"></i></a>
+      </div>
+
+    </div>
+  </main>
+  
+  </section>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" title="Back to top">↑</button>
+
+
+  <footer>
+    <p>© 2026 Ademola. All rights reserved.</p>
+    Phone:09167068286. <br><br>
+    Email:ademolaolamilekan2010@gmail.com
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".skill-circle").forEach(circle => {
+    const value = Number(circle.dataset.value);
+    const angle = value * 3.6;
+
+    circle.style.background = `
+      conic-gradient(
+        #67e8f9 ${angle}deg,
+        #1e293b ${angle}deg
+      )
+    `;
+  });
+});
+</script>
+
+</body>
+
+</html>
